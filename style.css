@@ -1,0 +1,153 @@
+/* Deep Blue & Dark Green Glassmorphism Theme */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b132b;
+    color: #f4f5f6;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    color: #4cc9f0;
+    margin-bottom: 0.5rem;
+}
+
+.header .subtitle {
+    color: #a2a8d3;
+    font-size: 1.1rem;
+}
+
+.contact-links {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.contact-links a {
+    color: #4cc9f0;
+    text-decoration: none;
+    margin: 0 0.5rem;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
+}
+
+/* Glassmorphism Cards */
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-b: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.trajectory-card h2 {
+    color: #4cc9f0;
+}
+
+.trajectory-card p {
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+/* Tags */
+.tags {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.tag.blue {
+    background: rgba(76, 201, 240, 0.1);
+    color: #4cc9f0;
+    border: 1px solid rgba(76, 201, 240, 0.2);
+}
+
+.tag.green {
+    background: rgba(56, 176, 0, 0.1);
+    color: #70e000;
+    border: 1px solid rgba(56, 176, 0, 0.2);
+}
+
+/* Milestones Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.milestones-container h2 {
+    color: #70e000;
+    margin-bottom: 1.5rem;
+}
+
+.blue-border {
+    border-left: 4px solid #4cc9f0;
+}
+
+.green-border {
+    border-left: 4px solid #70e000;
+}
+
+.milestone-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.milestone-card p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.milestone-card ul {
+    list-style: none;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+}
+
+.milestone-card li {
+    margin-bottom: 0.5rem;
+}
